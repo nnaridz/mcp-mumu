@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-mumu"
+version = "1.0.0"
+description = "MCP Server for AI agents to control MuMu Player 12 Android Emulator"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "MiMoCode"}
+]
+keywords = [
+    "mcp", "mumu", "mumu-player", "android", "emulator", "adb",
+    "netease", "mobile", "automation"
+]
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+mcp-mumu = "mcp_mumu.server:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_mumu*"]
